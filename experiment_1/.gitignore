@@ -168,6 +168,7 @@
 !/fewshot_mean/*.sh
 !/fewshot_mean/*.json
 !/fewshot_mean/*.csv
+!/fewshot_mean/*.png
 !/fewshot_mean/judge_old_germany.txt
 !/fewshot_mean/behav/
 /fewshot_mean/behav/*
