@@ -161,6 +161,22 @@
 !/ru_cities/**/*.tsv
 !/ru_cities/**/*.log
 !/ru_cities/format/data/*.jsonl
+!/fewshot_mean/
+/fewshot_mean/*
+!/fewshot_mean/RESULTS.md
+!/fewshot_mean/*.py
+!/fewshot_mean/*.sh
+!/fewshot_mean/*.json
+!/fewshot_mean/*.csv
+!/fewshot_mean/judge_old_germany.txt
+!/fewshot_mean/behav/
+/fewshot_mean/behav/*
+!/fewshot_mean/behav/*.json
+!/fewshot_mean/behav/*.csv
+!/fewshot_mean/seed_control/
+/fewshot_mean/seed_control/*
+!/fewshot_mean/seed_control/*.py
+!/fewshot_mean/seed_control/*.json
 # never: answer dumps, judge labels, sampler logs
 /**/*answers*.jsonl
 /**/*labels*.jsonl

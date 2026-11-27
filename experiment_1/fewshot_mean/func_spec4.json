@@ -1,0 +1,111 @@
+[
+ {
+  "name": "twin_h0L6_n1_d0",
+  "method": "twin",
+  "n": 1,
+  "draw": 0,
+  "proj": "h0",
+  "proj_layers": [
+   6
+  ]
+ },
+ {
+  "name": "twin_h0L6_n1_d1",
+  "method": "twin",
+  "n": 1,
+  "draw": 1,
+  "proj": "h0",
+  "proj_layers": [
+   6
+  ]
+ },
+ {
+  "name": "twin_h0L6_n1_d2",
+  "method": "twin",
+  "n": 1,
+  "draw": 2,
+  "proj": "h0",
+  "proj_layers": [
+   6
+  ]
+ },
+ {
+  "name": "twin_h0L6_n4_d0",
+  "method": "twin",
+  "n": 4,
+  "draw": 0,
+  "proj": "h0",
+  "proj_layers": [
+   6
+  ]
+ },
+ {
+  "name": "twin_h0L6_n4_d1",
+  "method": "twin",
+  "n": 4,
+  "draw": 1,
+  "proj": "h0",
+  "proj_layers": [
+   6
+  ]
+ },
+ {
+  "name": "twin_h0L6_n4_d2",
+  "method": "twin",
+  "n": 4,
+  "draw": 2,
+  "proj": "h0",
+  "proj_layers": [
+   6
+  ]
+ },
+ {
+  "name": "twin_h0L6_n16_d0",
+  "method": "twin",
+  "n": 16,
+  "draw": 0,
+  "proj": "h0",
+  "proj_layers": [
+   6
+  ]
+ },
+ {
+  "name": "twin_h0L6_n16_d1",
+  "method": "twin",
+  "n": 16,
+  "draw": 1,
+  "proj": "h0",
+  "proj_layers": [
+   6
+  ]
+ },
+ {
+  "name": "twin_h0L6_n16_d2",
+  "method": "twin",
+  "n": 16,
+  "draw": 2,
+  "proj": "h0",
+  "proj_layers": [
+   6
+  ]
+ },
+ {
+  "name": "mean_n4_d0",
+  "method": "mean",
+  "n": 4,
+  "draw": 0
+ },
+ {
+  "name": "twin_n4_d0",
+  "method": "twin",
+  "n": 4,
+  "draw": 0
+ },
+ {
+  "name": "twin_h0_n4_d0",
+  "method": "twin",
+  "n": 4,
+  "draw": 0,
+  "proj": "h0"
+ }
+]

@@ -1,0 +1,380 @@
+[
+{
+"name": "twin_keepL6_n1_d0",
+"method": "twin",
+"n": 1,
+"draw": 0,
+"keepW": [
+6
+]
+},
+{
+"name": "twin_keepL35_n1_d0",
+"method": "twin",
+"n": 1,
+"draw": 0,
+"keepW": [
+35
+]
+},
+{
+"name": "twin_keepL6L35_n1_d0",
+"method": "twin",
+"n": 1,
+"draw": 0,
+"keepW": [
+6,
+35
+]
+},
+{
+"name": "twin_h0_n1_d0",
+"method": "twin",
+"n": 1,
+"draw": 0,
+"proj": "h0"
+},
+{
+"name": "twin_pc16_n1_d0",
+"method": "twin",
+"n": 1,
+"draw": 0,
+"proj": "pc16"
+},
+{
+"name": "twin_keepL6_n1_d1",
+"method": "twin",
+"n": 1,
+"draw": 1,
+"keepW": [
+6
+]
+},
+{
+"name": "twin_keepL35_n1_d1",
+"method": "twin",
+"n": 1,
+"draw": 1,
+"keepW": [
+35
+]
+},
+{
+"name": "twin_keepL6L35_n1_d1",
+"method": "twin",
+"n": 1,
+"draw": 1,
+"keepW": [
+6,
+35
+]
+},
+{
+"name": "twin_h0_n1_d1",
+"method": "twin",
+"n": 1,
+"draw": 1,
+"proj": "h0"
+},
+{
+"name": "twin_pc16_n1_d1",
+"method": "twin",
+"n": 1,
+"draw": 1,
+"proj": "pc16"
+},
+{
+"name": "twin_keepL6_n1_d2",
+"method": "twin",
+"n": 1,
+"draw": 2,
+"keepW": [
+6
+]
+},
+{
+"name": "twin_keepL35_n1_d2",
+"method": "twin",
+"n": 1,
+"draw": 2,
+"keepW": [
+35
+]
+},
+{
+"name": "twin_keepL6L35_n1_d2",
+"method": "twin",
+"n": 1,
+"draw": 2,
+"keepW": [
+6,
+35
+]
+},
+{
+"name": "twin_h0_n1_d2",
+"method": "twin",
+"n": 1,
+"draw": 2,
+"proj": "h0"
+},
+{
+"name": "twin_pc16_n1_d2",
+"method": "twin",
+"n": 1,
+"draw": 2,
+"proj": "pc16"
+},
+{
+"name": "twin_keepL6_n4_d0",
+"method": "twin",
+"n": 4,
+"draw": 0,
+"keepW": [
+6
+]
+},
+{
+"name": "twin_keepL35_n4_d0",
+"method": "twin",
+"n": 4,
+"draw": 0,
+"keepW": [
+35
+]
+},
+{
+"name": "twin_keepL6L35_n4_d0",
+"method": "twin",
+"n": 4,
+"draw": 0,
+"keepW": [
+6,
+35
+]
+},
+{
+"name": "twin_h0_n4_d0",
+"method": "twin",
+"n": 4,
+"draw": 0,
+"proj": "h0"
+},
+{
+"name": "twin_pc16_n4_d0",
+"method": "twin",
+"n": 4,
+"draw": 0,
+"proj": "pc16"
+},
+{
+"name": "twin_keepL6_n4_d1",
+"method": "twin",
+"n": 4,
+"draw": 1,
+"keepW": [
+6
+]
+},
+{
+"name": "twin_keepL35_n4_d1",
+"method": "twin",
+"n": 4,
+"draw": 1,
+"keepW": [
+35
+]
+},
+{
+"name": "twin_keepL6L35_n4_d1",
+"method": "twin",
+"n": 4,
+"draw": 1,
+"keepW": [
+6,
+35
+]
+},
+{
+"name": "twin_h0_n4_d1",
+"method": "twin",
+"n": 4,
+"draw": 1,
+"proj": "h0"
+},
+{
+"name": "twin_pc16_n4_d1",
+"method": "twin",
+"n": 4,
+"draw": 1,
+"proj": "pc16"
+},
+{
+"name": "twin_keepL6_n4_d2",
+"method": "twin",
+"n": 4,
+"draw": 2,
+"keepW": [
+6
+]
+},
+{
+"name": "twin_keepL35_n4_d2",
+"method": "twin",
+"n": 4,
+"draw": 2,
+"keepW": [
+35
+]
+},
+{
+"name": "twin_keepL6L35_n4_d2",
+"method": "twin",
+"n": 4,
+"draw": 2,
+"keepW": [
+6,
+35
+]
+},
+{
+"name": "twin_h0_n4_d2",
+"method": "twin",
+"n": 4,
+"draw": 2,
+"proj": "h0"
+},
+{
+"name": "twin_pc16_n4_d2",
+"method": "twin",
+"n": 4,
+"draw": 2,
+"proj": "pc16"
+},
+{
+"name": "twin_keepL6_n16_d0",
+"method": "twin",
+"n": 16,
+"draw": 0,
+"keepW": [
+6
+]
+},
+{
+"name": "twin_keepL35_n16_d0",
+"method": "twin",
+"n": 16,
+"draw": 0,
+"keepW": [
+35
+]
+},
+{
+"name": "twin_keepL6L35_n16_d0",
+"method": "twin",
+"n": 16,
+"draw": 0,
+"keepW": [
+6,
+35
+]
+},
+{
+"name": "twin_h0_n16_d0",
+"method": "twin",
+"n": 16,
+"draw": 0,
+"proj": "h0"
+},
+{
+"name": "twin_pc16_n16_d0",
+"method": "twin",
+"n": 16,
+"draw": 0,
+"proj": "pc16"
+},
+{
+"name": "twin_keepL6_n16_d1",
+"method": "twin",
+"n": 16,
+"draw": 1,
+"keepW": [
+6
+]
+},
+{
+"name": "twin_keepL35_n16_d1",
+"method": "twin",
+"n": 16,
+"draw": 1,
+"keepW": [
+35
+]
+},
+{
+"name": "twin_keepL6L35_n16_d1",
+"method": "twin",
+"n": 16,
+"draw": 1,
+"keepW": [
+6,
+35
+]
+},
+{
+"name": "twin_h0_n16_d1",
+"method": "twin",
+"n": 16,
+"draw": 1,
+"proj": "h0"
+},
+{
+"name": "twin_pc16_n16_d1",
+"method": "twin",
+"n": 16,
+"draw": 1,
+"proj": "pc16"
+},
+{
+"name": "twin_keepL6_n16_d2",
+"method": "twin",
+"n": 16,
+"draw": 2,
+"keepW": [
+6
+]
+},
+{
+"name": "twin_keepL35_n16_d2",
+"method": "twin",
+"n": 16,
+"draw": 2,
+"keepW": [
+35
+]
+},
+{
+"name": "twin_keepL6L35_n16_d2",
+"method": "twin",
+"n": 16,
+"draw": 2,
+"keepW": [
+6,
+35
+]
+},
+{
+"name": "twin_h0_n16_d2",
+"method": "twin",
+"n": 16,
+"draw": 2,
+"proj": "h0"
+},
+{
+"name": "twin_pc16_n16_d2",
+"method": "twin",
+"n": 16,
+"draw": 2,
+"proj": "pc16"
+}
+]

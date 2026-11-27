@@ -1,0 +1,443 @@
+[
+{
+"name": "mean_n1_d0",
+"method": "mean",
+"n": 1,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin_n1_d0",
+"method": "twin",
+"n": 1,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin+wrf_n1_d0",
+"method": "twin+wrf",
+"n": 1,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "mean_n1_d1",
+"method": "mean",
+"n": 1,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin_n1_d1",
+"method": "twin",
+"n": 1,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin+wrf_n1_d1",
+"method": "twin+wrf",
+"n": 1,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "mean_n1_d2",
+"method": "mean",
+"n": 1,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin_n1_d2",
+"method": "twin",
+"n": 1,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin+wrf_n1_d2",
+"method": "twin+wrf",
+"n": 1,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "mean_n2_d0",
+"method": "mean",
+"n": 2,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin_n2_d0",
+"method": "twin",
+"n": 2,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin+wrf_n2_d0",
+"method": "twin+wrf",
+"n": 2,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "mean_n2_d1",
+"method": "mean",
+"n": 2,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin_n2_d1",
+"method": "twin",
+"n": 2,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin+wrf_n2_d1",
+"method": "twin+wrf",
+"n": 2,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "mean_n2_d2",
+"method": "mean",
+"n": 2,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin_n2_d2",
+"method": "twin",
+"n": 2,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin+wrf_n2_d2",
+"method": "twin+wrf",
+"n": 2,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "mean_n4_d0",
+"method": "mean",
+"n": 4,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin_n4_d0",
+"method": "twin",
+"n": 4,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin+wrf_n4_d0",
+"method": "twin+wrf",
+"n": 4,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "mean_n4_d1",
+"method": "mean",
+"n": 4,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin_n4_d1",
+"method": "twin",
+"n": 4,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin+wrf_n4_d1",
+"method": "twin+wrf",
+"n": 4,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "mean_n4_d2",
+"method": "mean",
+"n": 4,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin_n4_d2",
+"method": "twin",
+"n": 4,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin+wrf_n4_d2",
+"method": "twin+wrf",
+"n": 4,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "mean_n8_d0",
+"method": "mean",
+"n": 8,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin_n8_d0",
+"method": "twin",
+"n": 8,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin+wrf_n8_d0",
+"method": "twin+wrf",
+"n": 8,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "mean_n8_d1",
+"method": "mean",
+"n": 8,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin_n8_d1",
+"method": "twin",
+"n": 8,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin+wrf_n8_d1",
+"method": "twin+wrf",
+"n": 8,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "mean_n8_d2",
+"method": "mean",
+"n": 8,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin_n8_d2",
+"method": "twin",
+"n": 8,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin+wrf_n8_d2",
+"method": "twin+wrf",
+"n": 8,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "mean_n16_d0",
+"method": "mean",
+"n": 16,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin_n16_d0",
+"method": "twin",
+"n": 16,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin+wrf_n16_d0",
+"method": "twin+wrf",
+"n": 16,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "mean_n16_d1",
+"method": "mean",
+"n": 16,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin_n16_d1",
+"method": "twin",
+"n": 16,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin+wrf_n16_d1",
+"method": "twin+wrf",
+"n": 16,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "mean_n16_d2",
+"method": "mean",
+"n": 16,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin_n16_d2",
+"method": "twin",
+"n": 16,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin+wrf_n16_d2",
+"method": "twin+wrf",
+"n": 16,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "mean_n32_d0",
+"method": "mean",
+"n": 32,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin_n32_d0",
+"method": "twin",
+"n": 32,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin+wrf_n32_d0",
+"method": "twin+wrf",
+"n": 32,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "mean_n32_d1",
+"method": "mean",
+"n": 32,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin_n32_d1",
+"method": "twin",
+"n": 32,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin+wrf_n32_d1",
+"method": "twin+wrf",
+"n": 32,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "mean_n32_d2",
+"method": "mean",
+"n": 32,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin_n32_d2",
+"method": "twin",
+"n": 32,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin+wrf_n32_d2",
+"method": "twin+wrf",
+"n": 32,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "mean_n64_d0",
+"method": "mean",
+"n": 64,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin_n64_d0",
+"method": "twin",
+"n": 64,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "twin+wrf_n64_d0",
+"method": "twin+wrf",
+"n": 64,
+"draw": 0,
+"rank": 0
+},
+{
+"name": "mean_n64_d1",
+"method": "mean",
+"n": 64,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin_n64_d1",
+"method": "twin",
+"n": 64,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "twin+wrf_n64_d1",
+"method": "twin+wrf",
+"n": 64,
+"draw": 1,
+"rank": 0
+},
+{
+"name": "mean_n64_d2",
+"method": "mean",
+"n": 64,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin_n64_d2",
+"method": "twin",
+"n": 64,
+"draw": 2,
+"rank": 0
+},
+{
+"name": "twin+wrf_n64_d2",
+"method": "twin+wrf",
+"n": 64,
+"draw": 2,
+"rank": 0
+}
+]
