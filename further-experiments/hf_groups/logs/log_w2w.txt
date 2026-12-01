@@ -1,0 +1,14 @@
+[     1s] 64 modules, 99648 numbers per LoRA, scale 27.0; fetching all_weights.pt (25.9 GB)
+[    74s] fetched; RAM available 53 GB
+[   100s] data 64974 x 99648, device cuda
+[   101s]   module 1 of 64: down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_q in 320 out 320  E 1.742
+[   106s]   module 9 of 64: down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_q in 640 out 640  E 3.282
+[   113s]   module 17 of 64: down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_q in 1280 out 1280  E 10.9
+[   128s]   module 25 of 64: mid_block.attentions.0.transformer_blocks.0.attn1.to_q in 1280 out 1280  E 9.57
+[   143s]   module 33 of 64: up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_q in 1280 out 1280  E 15.88
+[   157s]   module 41 of 64: up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_q in 640 out 640  E 5.951
+[   163s]   module 49 of 64: up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_q in 640 out 640  E 6.154
+[   168s]   module 57 of 64: up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_q in 320 out 320  E 1.694
+[   172s] all 64974: E 399.83  S 96.649  shared share 0.2417  rho 3.137
+[   172s] sample of 4096: E 399.7  S 96.494  rho 3.142
+GRAM_DONE w2w

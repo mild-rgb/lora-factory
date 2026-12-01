@@ -1,0 +1,23 @@
+[     0s] lots_of_loras: 1172 items, kind lora, device cuda, free disk 252 GB, token yes
+[    34s]   fetched 200 of 1172; disk free 244 GB; 429s 0
+[    68s]   fetched 400 of 1172; disk free 236 GB; 429s 0
+[   101s]   fetched 600 of 1172; disk free 229 GB; 429s 0
+[   134s]   fetched 800 of 1172; disk free 221 GB; 429s 0
+[   168s]   fetched 1000 of 1172; disk free 214 GB; 429s 0
+[   196s] fetched: 1172 ok, 0 dropped; reasons {}
+[   196s] 1172 items, 96 modules, 32 layers (kept), 3 types: ['self_attn.k_proj', 'self_attn.q_proj', 'self_attn.v_proj']
+[   200s]   module 1 of 96: model.layers.0.self_attn.k_proj  E 0.565  S 0.001778
+[   214s]   module 10 of 96: model.layers.11.self_attn.k_proj  E 0.4672  S 0.0002437
+[   229s]   module 19 of 96: model.layers.14.self_attn.k_proj  E 0.5015  S 0.0004365
+[   244s]   module 28 of 96: model.layers.17.self_attn.k_proj  E 0.5106  S 0.0004871
+[   260s]   module 37 of 96: model.layers.2.self_attn.k_proj  E 0.43  S 0.0003823
+[   277s]   module 46 of 96: model.layers.22.self_attn.k_proj  E 0.6009  S 0.000545
+[   294s]   module 55 of 96: model.layers.25.self_attn.k_proj  E 0.5211  S 0.0005652
+[   314s]   module 64 of 96: model.layers.28.self_attn.k_proj  E 0.5516  S 0.00052
+[   333s]   module 73 of 96: model.layers.30.self_attn.k_proj  E 0.5715  S 0.0006498
+[   351s]   module 82 of 96: model.layers.5.self_attn.k_proj  E 0.4589  S 0.0002214
+[   370s]   module 91 of 96: model.layers.8.self_attn.k_proj  E 0.4588  S 0.0003558
+[   380s] self-test {'dense_vs_factored:model.layers.0.self_attn.k_proj': 2.9299314236346774e-05, 'dense_vs_factored:model.layers.23.self_attn.k_proj': 6.747862167049926e-07, 'dense_vs_factored:model.layers.9.self_attn.v_proj': 1.951883412415142e-06}
+[   380s] whole model: E 102.46  S 0.12741  shared share 0.0012  rho 803.162
+[   384s] wrote /content/hfg/out/lots_of_loras/gram.npz (204 MB)
+GRAM_DONE lots_of_loras

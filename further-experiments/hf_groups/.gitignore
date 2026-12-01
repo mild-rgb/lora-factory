@@ -1,0 +1,5 @@
+# big or downloaded things stay out of git
+out/
+_hf/
+survey/peft.jsonl.gz
+__pycache__/

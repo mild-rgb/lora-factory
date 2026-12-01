@@ -1,0 +1,38 @@
+[     0s] flock_qwen05: 4000 items, kind lora, device cuda, free disk 253 GB, token yes
+[    34s]   fetched 200 of 4000; disk free 252 GB; 429s 0
+[    68s]   fetched 400 of 4000; disk free 251 GB; 429s 0
+[   101s]   fetched 600 of 4000; disk free 251 GB; 429s 0
+[   134s]   fetched 800 of 4000; disk free 250 GB; 429s 0
+[   168s]   fetched 1000 of 4000; disk free 249 GB; 429s 0
+[   201s]   fetched 1200 of 4000; disk free 249 GB; 429s 0
+[   235s]   fetched 1400 of 4000; disk free 248 GB; 429s 0
+[   268s]   fetched 1600 of 4000; disk free 247 GB; 429s 0
+[   301s]   fetched 1800 of 4000; disk free 247 GB; 429s 0
+[   334s]   fetched 2000 of 4000; disk free 246 GB; 429s 0
+[   368s]   fetched 2200 of 4000; disk free 245 GB; 429s 0
+[   401s]   fetched 2400 of 4000; disk free 245 GB; 429s 0
+[   434s]   fetched 2600 of 4000; disk free 244 GB; 429s 0
+[   498s]   fetched 2800 of 4000; disk free 244 GB; 429s 9
+[   531s]   fetched 3000 of 4000; disk free 242 GB; 429s 9
+[   565s]   fetched 3200 of 4000; disk free 241 GB; 429s 9
+[   598s]   fetched 3400 of 4000; disk free 241 GB; 429s 9
+[   631s]   fetched 3600 of 4000; disk free 240 GB; 429s 9
+[   665s]   fetched 3800 of 4000; disk free 239 GB; 429s 9
+[   698s]   fetched 4000 of 4000; disk free 239 GB; 429s 9
+[   698s] fetched: 4000 ok, 0 dropped; reasons {}
+[   698s] 4000 items, 96 modules, 24 layers (4 bands), 4 types: ['self_attn.k_proj', 'self_attn.o_proj', 'self_attn.q_proj', 'self_attn.v_proj']
+[   699s]   module 1 of 96: model.layers.0.self_attn.k_proj  E 0.004784  S 5.613e-07
+[   705s]   module 10 of 96: model.layers.10.self_attn.o_proj  E 0.003445  S 2.019e-07
+[   712s]   module 19 of 96: model.layers.12.self_attn.q_proj  E 0.07695  S 0.001336
+[   720s]   module 28 of 96: model.layers.14.self_attn.v_proj  E 0.09932  S 0.005888
+[   726s]   module 37 of 96: model.layers.17.self_attn.k_proj  E 0.004157  S 1.754e-07
+[   732s]   module 46 of 96: model.layers.19.self_attn.o_proj  E 0.004157  S 3.387e-07
+[   739s]   module 55 of 96: model.layers.20.self_attn.q_proj  E 0.1089  S 0.002838
+[   747s]   module 64 of 96: model.layers.22.self_attn.v_proj  E 0.255  S 0.03962
+[   753s]   module 73 of 96: model.layers.4.self_attn.k_proj  E 0.004236  S 2.322e-07
+[   759s]   module 82 of 96: model.layers.6.self_attn.o_proj  E 0.003756  S 2.154e-07
+[   766s]   module 91 of 96: model.layers.8.self_attn.q_proj  E 0.07203  S 0.001461
+[   771s] self-test {'dense_vs_factored:model.layers.0.self_attn.k_proj': 0.0, 'dense_vs_factored:model.layers.2.self_attn.k_proj': 0.0, 'dense_vs_factored:model.layers.9.self_attn.v_proj': 4.916128506972448e-07}
+[   771s] whole model: E 5.7649  S 0.35119  shared share 0.0609  rho 15.416
+[   774s] wrote /content/hfg/out/flock_qwen05/gram.npz (642 MB)
+GRAM_DONE flock_qwen05

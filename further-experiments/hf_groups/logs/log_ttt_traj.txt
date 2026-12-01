@@ -1,0 +1,19 @@
+[     0s] ttt_traj: 325 items, kind lora, device cuda, free disk 251 GB, token yes
+[  3383s]   fetched 200 of 325; disk free 184 GB; 429s 0
+[  5297s] fetched: 310 ok, 15 dropped; reasons {'ChunkedEncodingError': 15}
+[  5297s] 310 items, 252 modules, 36 layers (kept), 7 types: ['mlp.down_proj', 'mlp.gate_proj', 'mlp.up_proj', 'self_attn.k_proj', 'self_attn.o_proj', 'self_attn.q_proj', 'self_attn.v_proj']
+[  5302s]   module 1 of 252: model.layers.0.mlp.down_proj  E 0.001886  S 0.0002215
+[  5353s]   module 26 of 252: model.layers.11.self_attn.o_proj  E 0.002081  S 0.0002629
+[  5405s]   module 51 of 252: model.layers.15.mlp.gate_proj  E 0.006214  S 0.0008557
+[  5459s]   module 76 of 252: model.layers.18.self_attn.q_proj  E 0.002034  S 0.0002823
+[  5516s]   module 101 of 252: model.layers.21.mlp.up_proj  E 0.006337  S 0.0008349
+[  5568s]   module 126 of 252: model.layers.24.self_attn.v_proj  E 0.0005323  S 6.81e-05
+[  5626s]   module 151 of 252: model.layers.28.self_attn.k_proj  E 0.0005282  S 6.305e-05
+[  5681s]   module 176 of 252: model.layers.31.mlp.down_proj  E 0.002102  S 0.0002586
+[  5737s]   module 201 of 252: model.layers.34.self_attn.o_proj  E 0.00213  S 0.0002478
+[  5793s]   module 226 of 252: model.layers.6.mlp.gate_proj  E 0.005503  S 0.0006872
+[  5849s]   module 251 of 252: model.layers.9.self_attn.q_proj  E 0.001917  S 0.0002384
+[  5849s] self-test {'dense_vs_factored:model.layers.0.mlp.down_proj': 2.6911844754869926e-06, 'dense_vs_factored:model.layers.25.mlp.down_proj': 2.2472739614132237e-06, 'dense_vs_factored:model.layers.9.self_attn.v_proj': 8.762998198734492e-06}
+[  5849s] whole model: E 0.65451  S 0.083181  shared share 0.1271  rho 6.868
+[  5855s] wrote /content/hfg/out/ttt_traj/gram.npz (18 MB)
+GRAM_DONE ttt_traj

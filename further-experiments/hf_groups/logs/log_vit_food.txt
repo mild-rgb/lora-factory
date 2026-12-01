@@ -1,0 +1,21 @@
+[     0s] vit_food: 601 items, kind lora, device cuda, free disk 252 GB, token yes
+[    34s]   fetched 200 of 601; disk free 249 GB; 429s 0
+[    68s]   fetched 400 of 601; disk free 246 GB; 429s 0
+[   101s]   fetched 600 of 601; disk free 244 GB; 429s 0
+[   101s] fetched: 601 ok, 0 dropped; reasons {}
+[   101s] 601 items, 72 modules, 24 layers (kept), 3 types: ['attention.attention.key', 'attention.attention.query', 'attention.attention.value']
+[   101s]   module 1 of 72: vit.encoder.layer.0.attention.attention.key  E 22.38  S 0.9721
+[   104s]   module 8 of 72: vit.encoder.layer.10.attention.attention.query  E 31.28  S 1.231
+[   106s]   module 15 of 72: vit.encoder.layer.12.attention.attention.value  E 22.71  S 0.9818
+[   108s]   module 22 of 72: vit.encoder.layer.15.attention.attention.key  E 26.35  S 0.337
+[   110s]   module 29 of 72: vit.encoder.layer.17.attention.attention.query  E 42.37  S 0.8742
+[   112s]   module 36 of 72: vit.encoder.layer.19.attention.attention.value  E 35.46  S 1.26
+[   114s]   module 43 of 72: vit.encoder.layer.21.attention.attention.key  E 28.98  S 0.5766
+[   116s]   module 50 of 72: vit.encoder.layer.23.attention.attention.query  E 40.21  S 2.382
+[   118s]   module 57 of 72: vit.encoder.layer.4.attention.attention.value  E 10.81  S 0.6161
+[   120s]   module 64 of 72: vit.encoder.layer.7.attention.attention.key  E 21.09  S 0.3375
+[   123s]   module 71 of 72: vit.encoder.layer.9.attention.attention.query  E 28.91  S 0.8996
+[   123s] self-test {'dense_vs_factored:vit.encoder.layer.0.attention.attention.key': 1.5820963066976448e-07, 'dense_vs_factored:vit.encoder.layer.2.attention.attention.key': 1.0102689538649005e-07, 'dense_vs_factored:vit.encoder.layer.9.attention.attention.value': 1.343629037627045e-07}
+[   123s] whole model: E 2028.2  S 60.816  shared share 0.0300  rho 32.350
+[   124s] wrote /content/hfg/out/vit_food/gram.npz (42 MB)
+GRAM_DONE vit_food

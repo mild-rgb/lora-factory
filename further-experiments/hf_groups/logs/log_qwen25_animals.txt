@@ -1,0 +1,19 @@
+[     0s] qwen25_animals: 265 items, kind lora, device cuda, free disk 252 GB, token yes
+[    48s]   fetched 200 of 265; disk free 236 GB; 429s 0
+[    61s] fetched: 265 ok, 0 dropped; reasons {}
+[    61s] 265 items, 196 modules, 28 layers (kept), 7 types: ['mlp.down_proj', 'mlp.gate_proj', 'mlp.up_proj', 'self_attn.k_proj', 'self_attn.o_proj', 'self_attn.q_proj', 'self_attn.v_proj']
+[    62s]   module 1 of 196: model.layers.0.mlp.down_proj  E 1.351  S 0.1089
+[    64s]   module 20 of 196: model.layers.10.self_attn.q_proj  E 0.4723  S 0.05215
+[    66s]   module 39 of 196: model.layers.13.self_attn.k_proj  E 0.06617  S 0.00709
+[    67s]   module 58 of 196: model.layers.16.mlp.gate_proj  E 7.916  S 0.8398
+[    69s]   module 77 of 196: model.layers.18.self_attn.v_proj  E 0.1413  S 0.01183
+[    71s]   module 96 of 196: model.layers.20.self_attn.o_proj  E 0.7195  S 0.1167
+[    73s]   module 115 of 196: model.layers.23.mlp.up_proj  E 9.342  S 1.573
+[    74s]   module 134 of 196: model.layers.26.mlp.down_proj  E 89.26  S 13.03
+[    76s]   module 153 of 196: model.layers.3.self_attn.q_proj  E 0.5613  S 0.0421
+[    78s]   module 172 of 196: model.layers.6.self_attn.k_proj  E 0.06681  S 0.007796
+[    80s]   module 191 of 196: model.layers.9.mlp.gate_proj  E 9.374  S 0.6062
+[    80s] self-test {'dense_vs_factored:model.layers.0.mlp.down_proj': 2.519397926141092e-07, 'dense_vs_factored:model.layers.21.mlp.down_proj': 1.0281318868952458e-07, 'dense_vs_factored:model.layers.9.self_attn.v_proj': 2.631086466209747e-07}
+[    80s] whole model: E 615.8  S 90.729  shared share 0.1473  rho 5.787
+[    83s] wrote /content/hfg/out/qwen25_animals/gram.npz (11 MB)
+GRAM_DONE qwen25_animals

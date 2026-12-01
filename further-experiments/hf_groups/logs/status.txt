@@ -1,0 +1,3 @@
+2026-12-01T19:01:42 start VERSIONS python 3.13.16 torch 2.14.1+cu130 numpy 2.4.6 safetensors 0.8.0 hub 1.33.0 gpu NVIDIA L4 | RAM 52 GB | disk free 236G
+2026-12-01T19:12:12 ok introspection |  whole model: E 11.237  S 0.21702  shared share 0.0193  rho 50.777
+2026-12-01T19:12:13 ok all

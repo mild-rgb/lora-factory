@@ -1,0 +1,25 @@
+[     0s] gpt2_shadow: 1367 items, kind lora, device cuda, free disk 253 GB, token yes
+[    47s]   fetched 200 of 1367; disk free 252 GB; 429s 0
+[    96s]   fetched 400 of 1367; disk free 252 GB; 429s 0
+[   137s]   fetched 600 of 1367; disk free 251 GB; 429s 0
+[   176s]   fetched 800 of 1367; disk free 251 GB; 429s 0
+[   209s]   fetched 1000 of 1367; disk free 250 GB; 429s 0
+[   250s]   fetched 1200 of 1367; disk free 250 GB; 429s 0
+[   281s] fetched: 1367 ok, 0 dropped; reasons {}
+[   281s] 1367 items, 12 modules, 12 layers (kept), 1 types: ['attn.c_attn']
+[   282s]   module 1 of 12: transformer.h.0.attn.c_attn  E 89.61  S 0.7082
+[   283s]   module 2 of 12: transformer.h.1.attn.c_attn  E 97.13  S 0.6426
+[   284s]   module 3 of 12: transformer.h.10.attn.c_attn  E 113.4  S 1.508
+[   285s]   module 4 of 12: transformer.h.11.attn.c_attn  E 130.1  S 1.484
+[   285s]   module 5 of 12: transformer.h.2.attn.c_attn  E 100.4  S 0.5445
+[   286s]   module 6 of 12: transformer.h.3.attn.c_attn  E 81.89  S 0.3766
+[   287s]   module 7 of 12: transformer.h.4.attn.c_attn  E 81.94  S 0.5369
+[   288s]   module 8 of 12: transformer.h.5.attn.c_attn  E 78.78  S 0.6846
+[   289s]   module 9 of 12: transformer.h.6.attn.c_attn  E 73.11  S 0.6702
+[   290s]   module 10 of 12: transformer.h.7.attn.c_attn  E 92.08  S 1.215
+[   290s]   module 11 of 12: transformer.h.8.attn.c_attn  E 82.03  S 0.858
+[   291s]   module 12 of 12: transformer.h.9.attn.c_attn  E 104.6  S 1.542
+[   291s] self-test {'dense_vs_factored:transformer.h.0.attn.c_attn': 1.7459288221266205e-07, 'dense_vs_factored:transformer.h.4.attn.c_attn': 2.350426321470406e-06, 'dense_vs_factored:transformer.h.9.attn.c_attn': 3.852089734161317e-07}
+[   291s] whole model: E 1125.2  S 10.771  shared share 0.0096  rho 103.462
+[   292s] wrote /content/hfg/out/gpt2_shadow/gram.npz (112 MB)
+GRAM_DONE gpt2_shadow

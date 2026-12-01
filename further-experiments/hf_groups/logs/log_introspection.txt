@@ -1,0 +1,21 @@
+[     0s] introspection: 671 items, kind lora, device cuda, free disk 253 GB, token yes
+[    80s]   fetched 200 of 671; disk free 232 GB; 429s 0
+[   155s]   fetched 400 of 671; disk free 205 GB; 429s 0
+[   234s]   fetched 600 of 671; disk free 179 GB; 429s 0
+[   268s] fetched: 671 ok, 0 dropped; reasons {}
+[   268s] 600 items, 252 modules, 36 layers (kept), 7 types: ['mlp.down_proj', 'mlp.gate_proj', 'mlp.up_proj', 'self_attn.k_proj', 'self_attn.o_proj', 'self_attn.q_proj', 'self_attn.v_proj']
+[   273s]   module 1 of 252: model.layers.0.mlp.down_proj  E 0.02053  S 0.0006844
+[   301s]   module 26 of 252: model.layers.11.self_attn.o_proj  E 0.02574  S 0.0006562
+[   332s]   module 51 of 252: model.layers.15.mlp.gate_proj  E 0.08119  S 0.001002
+[   364s]   module 76 of 252: model.layers.18.self_attn.q_proj  E 0.02517  S 0.000209
+[   399s]   module 101 of 252: model.layers.21.mlp.up_proj  E 0.08905  S 0.001253
+[   431s]   module 126 of 252: model.layers.24.self_attn.v_proj  E 0.007122  S 8.822e-05
+[   467s]   module 151 of 252: model.layers.28.self_attn.k_proj  E 0.005565  S 3.029e-05
+[   501s]   module 176 of 252: model.layers.31.mlp.down_proj  E 0.04692  S 0.002388
+[   534s]   module 201 of 252: model.layers.34.self_attn.o_proj  E 0.04183  S 0.002177
+[   569s]   module 226 of 252: model.layers.6.mlp.gate_proj  E 0.06372  S 0.0007629
+[   601s]   module 251 of 252: model.layers.9.self_attn.q_proj  E 0.01614  S 7.836e-05
+[   602s] self-test {'dense_vs_factored:model.layers.0.mlp.down_proj': 4.385844514535176e-07, 'dense_vs_factored:model.layers.25.mlp.down_proj': 6.168675619229497e-07, 'dense_vs_factored:model.layers.9.self_attn.v_proj': 5.101369215118794e-07}
+[   602s] whole model: E 11.237  S 0.21702  shared share 0.0193  rho 50.777
+[   607s] wrote /content/hfg/out/introspection/gram.npz (65 MB)
+GRAM_DONE introspection
